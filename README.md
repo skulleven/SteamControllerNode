@@ -3,6 +3,9 @@ This project allows you to get which inputs are pressed on your Steam Controller
 
 Special thanks to folks over at [VSCView](https://github.com/Nielk1/VSCView) this project wouldn't have been possible without their awesome work!
 
+# Installation
+    npm i steamcontrollernode
+
 # Example
 You need Steam running in the background for this to work.
 
