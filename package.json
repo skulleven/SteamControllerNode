@@ -6,7 +6,7 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": ["Steam", "Controller", "Steam Controller"],
+  "keywords": ["Steam", "Controller", "Steam Controller", "hid", "bluetooth", "usb"],
   "author": "Skulleven",
   "license": "ISC",
   "type": "commonjs",
